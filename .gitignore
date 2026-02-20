@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+
+# Runtime files
+news.db
+news_bot.log
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
